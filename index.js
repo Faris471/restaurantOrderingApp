@@ -62,12 +62,17 @@ function finishOrder (form){
     myForm.classList.toggle("hidden")
     document.getElementById("invoice-items").classList.toggle("hidden")
     invoiceArray.length = 0
-    greets.innerHTML = `
+    greets.textContent = `
     Thanks, ${data.get("name")}! Your order is on its way!
     `
     document.getElementById("order-greeting").classList.toggle("hidden")
     setTimeout(function(){
-       document.getElementById("order-greeting").classList.toggle("hidden") 
+        document.getElementById("order-greeting").classList.toggle("hidden")
+        document.getElementById("invoice-items").classList.remove("hidden")
+        // keep the footer open if a new order was started during the message
+        if (invoiceArray.length === 0) {
+            myFooter.classList.add("hidden")
+        }
     },5000)
 }
 

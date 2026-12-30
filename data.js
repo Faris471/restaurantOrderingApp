@@ -1,7 +1,7 @@
 const menuArray = [
     {
         name: "Pizza",
-        ingredients: ["Pepperoni", "Mushrom", "Mozarella"],
+        ingredients: ["Pepperoni", "Mushroom", "Mozzarella"],
         id: 0,
         price: 14,
         emoji: "🍕"
@@ -14,8 +14,8 @@ const menuArray = [
         id: 1
     },
         {
-        name: "matrix",
-        ingredients: ["Cock flavor", "Caffine", "Carbonated water"],
+        name: "Matrix",
+        ingredients: ["Coca flavor", "caffeine", "Carbonated water"],
         price: 12,
         emoji: "🥤",
         id: 2
